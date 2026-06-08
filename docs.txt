@@ -1,0 +1,4 @@
+doc1: AI improves search
+doc2: Machine learning models
+doc3: Search engines use ranking
+doc4: Deep learning applications
